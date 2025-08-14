@@ -1,0 +1,55 @@
+{
+  "name": "Nova Cruz Segura",
+  "short_name": "NCS",
+  "description": "Plataforma de segurança comunitária para monitoramento de riscos, denúncias e galeria de procurados em Nova Cruz.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976D2",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "categories": ["safety", "community", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Denunciar problema",
+      "short_name": "Denunciar",
+      "description": "Reportar um incidente de segurança",
+      "url": "/report",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Ver procurados",
+      "short_name": "Procurados",
+      "description": "Galeria de pessoas procuradas",
+      "url": "/wanted",
+      "icons": [
+        {
+          "src": "/icon-192x192.svg",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}
