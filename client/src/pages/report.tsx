@@ -9,6 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { ReportIcon } from "@/components/icons";
 import type { Neighborhood } from "@shared/schema";
 
 export default function Report() {

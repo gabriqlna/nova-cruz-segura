@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { ArrowLeft, Eye } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { SightingModal } from "@/components/sighting-modal";
+import { WantedIcon } from "@/components/icons";
 import type { WantedPerson, Neighborhood } from "@shared/schema";
 
 export default function Wanted() {
@@ -104,7 +105,7 @@ export default function Wanted() {
                         size="sm"
                         data-testid={`button-report-sighting-${person.id}`}
                       >
-                        <Eye className="w-4 h-4 mr-2" />
+                        <WantedIcon className="w-4 h-4 mr-2" size={16} />
                         Denunciar avistamento
                       </Button>
                     )}

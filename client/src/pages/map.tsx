@@ -1,8 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, AlertTriangle, AlertCircle, CheckCircle } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Alert, AlertDescription } from "@/components/ui/alert";
+import { RiskLowIcon, RiskMediumIcon, RiskHighIcon } from "@/components/icons";
 import { riskLevelMap, type RiskLevel } from "@/lib/types";
 import type { Neighborhood } from "@shared/schema";
 
@@ -14,11 +15,11 @@ export default function Map() {
   const getRiskIcon = (riskLevel: RiskLevel) => {
     switch (riskLevel) {
       case "high":
-        return <AlertCircle className="w-6 h-6 text-red-600" />;
+        return <RiskHighIcon className="w-6 h-6 text-red-600" size={24} />;
       case "medium":
-        return <AlertTriangle className="w-6 h-6 text-orange-600" />;
+        return <RiskMediumIcon className="w-6 h-6 text-orange-600" size={24} />;
       default:
-        return <CheckCircle className="w-6 h-6 text-green-600" />;
+        return <RiskLowIcon className="w-6 h-6 text-green-600" size={24} />;
     }
   };
 

@@ -8,6 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Send } from "lucide-react";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
+import { WantedIcon } from "./icons";
 import type { WantedPerson, Neighborhood } from "@shared/schema";
 
 interface SightingModalProps {

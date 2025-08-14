@@ -1,12 +1,12 @@
 import { Link, useLocation } from "wouter";
-import { Home, Map, Plus, UserSearch } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ShieldIcon, MapIcon, ReportIcon, WantedIcon } from "./icons";
 
 const navItems = [
-  { path: "/", icon: Home, label: "Início", testId: "nav-home" },
-  { path: "/map", icon: Map, label: "Mapa", testId: "nav-map" },
-  { path: "/report", icon: Plus, label: "Denunciar", testId: "nav-report" },
-  { path: "/wanted", icon: UserSearch, label: "Procurados", testId: "nav-wanted" },
+  { path: "/", icon: ShieldIcon, label: "Início", testId: "nav-home" },
+  { path: "/map", icon: MapIcon, label: "Mapa", testId: "nav-map" },
+  { path: "/report", icon: ReportIcon, label: "Denunciar", testId: "nav-report" },
+  { path: "/wanted", icon: WantedIcon, label: "Procurados", testId: "nav-wanted" },
 ];
 
 export function BottomNavigation() {
@@ -28,7 +28,7 @@ export function BottomNavigation() {
               )}
               data-testid={testId}
             >
-              <Icon className="w-5 h-5 mb-1" />
+              <Icon className="w-5 h-5 mb-1" size={20} />
               <span className="text-xs">{label}</span>
             </Link>
           );

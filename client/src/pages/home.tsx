@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { useQuery } from "@tanstack/react-query";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Map, AlertTriangle, UserSearch, Settings, TrafficCone, Eye } from "lucide-react";
+import { MapIcon, DangerIcon, WantedIcon, AdminIcon, TrafficIcon, CommunityIcon, ReportIcon } from "@/components/icons";
 import { RiskChip } from "@/components/risk-chip";
 import { categoryMap, type RiskLevel } from "@/lib/types";
 import type { Neighborhood, Report } from "@shared/schema";
@@ -26,11 +26,11 @@ export default function Home() {
   const getIconForCategory = (category: string) => {
     switch (category) {
       case "transito":
-        return <TrafficCone className="w-5 h-5 text-orange-600" />;
+        return <TrafficIcon className="w-5 h-5 text-orange-600" size={20} />;
       case "procurado":
-        return <Eye className="w-5 h-5 text-red-600" />;
+        return <WantedIcon className="w-5 h-5 text-red-600" size={20} />;
       default:
-        return <AlertTriangle className="w-5 h-5 text-yellow-600" />;
+        return <CommunityIcon className="w-5 h-5 text-yellow-600" size={20} />;
     }
   };
 
@@ -50,12 +50,12 @@ export default function Home() {
           <div className="flex space-x-2">
             <Link href="/wanted">
               <Button variant="ghost" size="sm" className="text-white hover:bg-blue-600" data-testid="button-wanted">
-                <UserSearch className="w-5 h-5" />
+                <WantedIcon className="w-5 h-5" size={20} />
               </Button>
             </Link>
             <Link href="/admin">
               <Button variant="ghost" size="sm" className="text-white hover:bg-blue-600" data-testid="button-admin">
-                <Settings className="w-5 h-5" />
+                <AdminIcon className="w-5 h-5" size={20} />
               </Button>
             </Link>
           </div>
@@ -78,7 +78,7 @@ export default function Home() {
               </div>
               <Link href="/map">
                 <Button className="bg-primary hover:bg-primary-dark" data-testid="button-map">
-                  <Map className="w-4 h-4 mr-2" />
+                  <MapIcon className="w-4 h-4 mr-2" size={16} />
                   Mapa
                 </Button>
               </Link>
@@ -94,7 +94,7 @@ export default function Home() {
               className="w-full h-16 bg-blue-50 border-blue-200 text-primary hover:bg-blue-100"
               data-testid="button-report"
             >
-              <AlertTriangle className="w-5 h-5 mr-2" />
+              <ReportIcon className="w-5 h-5 mr-2" size={20} />
               Denunciar
             </Button>
           </Link>
@@ -104,7 +104,7 @@ export default function Home() {
               className="w-full h-16 border-gray-200 text-gray-700 hover:bg-gray-50"
               data-testid="button-wanted-main"
             >
-              <UserSearch className="w-5 h-5 mr-2" />
+              <WantedIcon className="w-5 h-5 mr-2" size={20} />
               Procurados
             </Button>
           </Link>
